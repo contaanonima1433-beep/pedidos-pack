@@ -15,16 +15,16 @@
 
       <div class="hero-content">
         <div>
-          <p class="eyebrow">Compra rápida e segura</p>
-          <h1>Adquira itens, benefícios e vantagens para o seu personagem.</h1>
+          <p class="eyebrow">Pedidos Pack</p>
+          <h1>O marketplace oficial para pedidos no seu RP.</h1>
           <p class="hero-text">
-            Monte seu pacote ideal para o RP e receba tudo de forma simples.
+            Adicione produtos, monte pacotes e envie seu pedido direto para o WhatsApp da comunidade.
           </p>
-          <a href="#produtos" class="btn">Explorar produtos</a>
+          <a href="#produtos" class="btn">Ver produtos</a>
         </div>
         <div class="hero-card">
-          <h3>Promoção do dia</h3>
-          <p>Ganhe 20% de desconto no pacote VIP ao comprar hoje.</p>
+          <h3>Tema Pedidos Pack</h3>
+          <p>Painel admin, carrinho e chat de comunidade em um só lugar.</p>
         </div>
       </div>
     </header>
@@ -96,6 +96,46 @@
             <button class="btn" type="submit">Confirmar pedido</button>
             <p class="form-message" id="form-message"></p>
           </form>
+        </div>
+      </section>
+
+      <section class="section admin-section">
+        <div class="section-title">
+          <p class="eyebrow">Admin</p>
+          <h2>Painel de produtos</h2>
+        </div>
+
+        <div class="admin-grid">
+          <div class="admin-card">
+            <h3>Adicionar produto</h3>
+            <form id="admin-form">
+              <label>
+                Nome do produto
+                <input type="text" name="adminName" placeholder="Nome do item" required />
+              </label>
+              <label>
+                Descrição
+                <input type="text" name="adminDescription" placeholder="Descrição rápida" />
+              </label>
+              <label>
+                Preço (R$)
+                <input type="number" name="adminPrice" step="0.01" min="0" placeholder="Valor" required />
+              </label>
+              <button class="btn" type="submit">Adicionar produto</button>
+              <p class="form-message" id="admin-message"></p>
+            </form>
+          </div>
+
+          <div class="admin-card">
+            <h3>Configurar WhatsApp</h3>
+            <p>Insira o número ou link do chat da comunidade para receber os pedidos.</p>
+            <label>
+              Chat WhatsApp
+              <input id="whatsapp-target" type="text" placeholder="Ex: 5511999999999 ou https://chat.whatsapp.com/..." />
+            </label>
+            <button class="btn" id="save-whatsapp">Salvar link</button>
+            <p class="form-message" id="whatsapp-message"></p>
+          </div>
         </div>
       </section>
     </main>
