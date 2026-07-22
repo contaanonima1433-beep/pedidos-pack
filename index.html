@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>RP Shop</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero">
+      <nav class="nav">
+        <div class="brand">RP Shop</div>
+        <a href="#produtos" class="nav-link">Produtos</a>
+      </nav>
+
+      <div class="hero-content">
+        <div>
+          <p class="eyebrow">Compra rápida e segura</p>
+          <h1>Adquira itens, benefícios e vantagens para o seu personagem.</h1>
+          <p class="hero-text">
+            Monte seu pacote ideal para o RP e receba tudo de forma simples.
+          </p>
+          <a href="#produtos" class="btn">Explorar produtos</a>
+        </div>
+        <div class="hero-card">
+          <h3>Promoção do dia</h3>
+          <p>Ganhe 20% de desconto no pacote VIP ao comprar hoje.</p>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section" id="produtos">
+        <div class="section-title">
+          <p class="eyebrow">Catálogo</p>
+          <h2>Escolha o que deseja comprar</h2>
+        </div>
+
+        <div class="products-grid">
+          <article class="product-card">
+            <h3>Pacote de Moedas</h3>
+            <p>Ideal para quem quer mais recursos no RP.</p>
+            <div class="price">R$ 29,90</div>
+            <button class="btn small" data-name="Pacote de Moedas" data-price="29.90">Adicionar</button>
+          </article>
+
+          <article class="product-card">
+            <h3>VIP Mensal</h3>
+            <p>Benefícios especiais, prioridade e vantagens exclusivas.</p>
+            <div class="price">R$ 79,90</div>
+            <button class="btn small" data-name="VIP Mensal" data-price="79.90">Adicionar</button>
+          </article>
+
+          <article class="product-card">
+            <h3>Skin Épica</h3>
+            <p>Transforme o visual do seu personagem com estilo.</p>
+            <div class="price">R$ 59,90</div>
+            <button class="btn small" data-name="Skin Épica" data-price="59.90">Adicionar</button>
+          </article>
+
+          <article class="product-card">
+            <h3>Pacote de Recursos</h3>
+            <p>Itens de sobrevivência e utilidades para o seu dia a dia no RP.</p>
+            <div class="price">R$ 39,90</div>
+            <button class="btn small" data-name="Pacote de Recursos" data-price="39.90">Adicionar</button>
+          </article>
+        </div>
+      </section>
+
+      <section class="section checkout-section">
+        <div class="section-title">
+          <p class="eyebrow">Resumo</p>
+          <h2>Seu pedido</h2>
+        </div>
+
+        <div class="checkout-grid">
+          <div class="cart-card">
+            <h3>Carrinho</h3>
+            <ul id="cart-items"></ul>
+            <div class="total">Total: R$ <span id="total">0,00</span></div>
+          </div>
+
+          <form class="form-card" id="checkout-form">
+            <label>
+              Nome
+              <input type="text" name="name" placeholder="Seu nome no RP" required />
+            </label>
+            <label>
+              Discord / Contato
+              <input type="text" name="contact" placeholder="@usuario ou Discord" required />
+            </label>
+            <label>
+              Observações
+              <textarea name="notes" rows="4" placeholder="Alguma informação adicional?"></textarea>
+            </label>
+            <button class="btn" type="submit">Confirmar pedido</button>
+            <p class="form-message" id="form-message"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
